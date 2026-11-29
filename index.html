@@ -12,6 +12,17 @@
   <title>Shelby Dixon | Computer Engineering</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+
+<style id="homepage-field-photos">
+/* Two small photographs in their related homepage sections. */
+.home-field-figure{margin:1.75rem 0 0;padding:0;overflow:hidden;border:1px solid var(--line)}
+.home-field-figure img{display:block;width:100%;height:100%;object-fit:cover}
+.home-intro-figure{width:100%;max-width:230px;aspect-ratio:4/5}
+.home-intro-figure img{object-position:50% 52%}
+.home-kalo-figure{max-width:300px;aspect-ratio:5/6;margin-top:2rem}
+.home-kalo-figure img{object-position:50% 42%}
+@media(max-width:680px){.home-intro-figure,.home-kalo-figure{max-width:245px}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,6 +36,7 @@
       <div class="nav-links">
         <a href="index.html" aria-current="page">Home</a>
         <a href="projects.html">Selected Work</a>
+        <a href="project-demos/index.html">Project Demos</a>
         <a href="experience.html">Experience</a>
         <a href="resume.html">Résumé</a>
         <a href="contact.html">Contact</a>
@@ -70,6 +82,9 @@
         <li>Software Engineering Intern at Oceanit</li>
         <li>Based in Honolulu, Hawaiʻi</li>
       </ul>
+      <figure class="home-field-figure home-intro-figure">
+        <img src="assets/images/farm-herbs.jpg" alt="Sorting fresh herbs during a farm harvest" loading="lazy" decoding="async">
+      </figure>
     </aside>
   </div>
 </section>
@@ -109,6 +124,7 @@
       </p>
     </div>
 
+    <p style="font-size:14px;margin:10px 0 20px;color:#526056">Short videos and interactive examples: <a href="project-demos/index.html">Open project demos</a></p>
     <div class="project-list">
       <article class="project-row">
         <div class="project-number">01</div>
@@ -193,6 +209,9 @@
     <div class="split-title">
       <p class="eyebrow">Why the background matters</p>
       <h2>Ten years of field operations changed how I see systems.</h2>
+      <figure class="home-field-figure home-kalo-figure">
+        <img src="assets/images/farm-kalo.jpg" alt="Harvesting kalo in a field of broad green leaves" loading="lazy" decoding="async">
+      </figure>
     </div>
     <div class="split-copy">
       <p>

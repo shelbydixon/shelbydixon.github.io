@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320" role="img" aria-labelledby="title"><title id="title">Raspberry Pi and sensor module schematic</title><rect width="540" height="320" fill="#edf1eb"/>
+<rect x="112" y="76" width="231" height="172" rx="9" fill="#336555" stroke="#244c41" stroke-width="4"/>
+<rect x="146" y="114" width="78" height="69" rx="5" fill="#333b38"/><rect x="242" y="110" width="58" height="86" rx="5" fill="#a4bbae"/><rect x="142" y="203" width="147" height="23" rx="4" fill="#bdc9bf"/>
+<g fill="#e8cb87"><circle cx="133" cy="98" r="5"/><circle cx="317" cy="98" r="5"/><circle cx="133" cy="226" r="5"/><circle cx="317" cy="226" r="5"/></g>
+<rect x="376" y="89" width="104" height="63" rx="5" fill="#eff3ef" stroke="#68867b" stroke-width="3"/>
+<rect x="378" y="189" width="104" height="63" rx="5" fill="#eff3ef" stroke="#68867b" stroke-width="3"/>
+<path d="M342 130C373 131 364 124 376 124M342 185C373 183 363 221 378 221" fill="none" stroke="#849887" stroke-width="5"/>
+<text x="228" y="62" text-anchor="middle" font-family="Arial" font-size="18" fill="#2e5146">Raspberry Pi 5</text>
+<text x="428" y="123" text-anchor="middle" font-family="Arial" font-size="14" fill="#4c665b">T / RH</text><text x="428" y="224" text-anchor="middle" font-family="Arial" font-size="14" fill="#4c665b">CO₂ / Light</text></svg>

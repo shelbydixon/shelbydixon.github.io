@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="590" viewBox="0 0 920 590" role="img" aria-labelledby="title desc">
+<title id="title">PUALEI wick-trial layout illustration</title>
+<desc id="desc">Schematic showing hemp mats in blue trays with white cords leading toward a shared black reservoir. The layout illustrates the method, not the exact physical placement or tray count.</desc>
+<rect width="920" height="590" fill="#e9ece7"/>
+<rect x="32" y="30" width="856" height="530" fill="#f6f6f2" stroke="#c6cfc5"/>
+<text x="65" y="78" font-family="Arial,sans-serif" font-size="19" fill="#274c3e" letter-spacing="1.8">WATER-DELIVERY TEST</text>
+<text x="65" y="103" font-family="Arial,sans-serif" font-size="13" fill="#6e776f">Schematic | arrangement simplified</text>
+<!-- trays and mat inserts -->
+<g stroke="#5e7c85" stroke-width="2">
+  <rect x="78" y="161" width="213" height="117" rx="8" fill="#dcebef"/>
+  <rect x="359" y="161" width="213" height="117" rx="8" fill="#dcebef"/>
+  <rect x="640" y="161" width="213" height="117" rx="8" fill="#dcebef"/>
+</g>
+<g stroke="#b5ab8c" stroke-width="2" fill="#e7dfc3">
+  <rect x="98" y="177" width="173" height="84" rx="8"/>
+  <rect x="379" y="177" width="173" height="84" rx="8"/>
+  <rect x="660" y="177" width="173" height="84" rx="8"/>
+</g>
+<g stroke="#cbc29f" stroke-width="2" opacity=".8">
+  <path d="M110 196H260M110 211H260M110 226H260M110 241H260"/>
+  <path d="M391 196H541M391 211H541M391 226H541M391 241H541"/>
+  <path d="M672 196H822M672 211H822M672 226H822M672 241H822"/>
+</g>
+<text x="190" y="295" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#42616b">Hemp mat</text>
+<text x="465" y="295" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#42616b">Hemp mat</text>
+<text x="745" y="295" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#42616b">Hemp mat</text>
+<!-- reservoir and wicks -->
+<path d="M390 375L405 505H535L548 375Z" fill="#26312f" stroke="#26312f" stroke-width="3"/>
+<rect x="393" y="369" width="153" height="20" rx="4" fill="#3a4642"/>
+<path d="M420 433Q470 441 517 433" fill="none" stroke="#839b94" stroke-width="7" opacity=".65"/>
+<g fill="none" stroke="#9cafa6" stroke-width="8" stroke-linecap="round"><path d="M190 251Q190 340 400 386Q448 397 451 437"/><path d="M465 252L465 430"/><path d="M744 251Q744 330 544 385Q503 396 493 434"/></g>
+<g fill="none" stroke="#fffdf4" stroke-width="5" stroke-linecap="round"><path d="M190 251Q190 340 400 386Q448 397 451 437"/><path d="M465 252L465 430"/><path d="M744 251Q744 330 544 385Q503 396 493 434"/></g>
+<text x="469" y="537" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#2e5146" font-weight="600">Shared reservoir</text>
+<text x="127" y="385" font-family="Arial,sans-serif" font-size="14" fill="#68746e">White wick cord</text>
+<path d="M252 377L313 368" stroke="#68746e"/>
+</svg>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Short project demonstrations from Shelby Dixon's applied engineering work.">
+<title>Project Demos | Shelby Dixon</title><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+:root{--paper:#f5f0e7;--white:#fffefb;--ink:#27312d;--forest:#315448;--line:#d9d4c9;--muted:#5a625d;--accent:#755a46}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+a{color:var(--forest);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible{outline:2px solid var(--forest);outline-offset:4px}
+.container{max-width:1040px;padding:0 30px;margin:auto}.bar{background:var(--white);border-bottom:1px solid var(--line)}.bar-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:16px;font-weight:650;text-decoration:none;color:var(--ink)}.links{display:flex;gap:20px;align-items:center;font-size:13px}.links a{text-decoration:none}.links a:hover{text-decoration:underline}
+header.page-title{padding:65px 0 48px}.eyebrow{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 12px}h1{font-size:clamp(32px,5vw,48px);font-weight:650;line-height:1.15;margin:0 0 16px;letter-spacing:-.04em}h2{font-size:clamp(23px,3vw,30px);line-height:1.2;letter-spacing:-.035em;margin:0 0 15px;font-weight:650}p{margin:0 0 13px}.intro{max-width:680px;color:#4a554f;font-size:17px}
+section.work{border-top:1px solid var(--line);padding:43px 0 50px}.tag{color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:11px;margin-bottom:8px}.subgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(230px,.65fr);gap:28px;align-items:start}.video{display:block;width:100%;aspect-ratio:16/10;object-fit:contain;background:#121713;border:1px solid #adb5ae;border-radius:1px}.desc{color:#4d5751;font-size:15px;line-height:1.6}.action{display:inline-block;margin-top:9px;font-size:14px;font-weight:650}.caution{font-size:12px;color:var(--muted);margin-top:11px}.photo{width:100%;height:350px;object-fit:cover;background:#e4ebe4;border:1px solid var(--line)}
+.pua-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:19px 0}.pua-metrics dt{font-weight:680;font-size:30px;color:var(--forest);letter-spacing:-.04em}.pua-metrics dd{margin:0;font-size:12px;color:var(--muted)}
+.paper-demo{border:1px solid var(--line);background:var(--white);padding:22px}.paper-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:15px}.paper-top span{color:var(--muted);font-size:13px}.paper-top button{background:white;color:var(--forest);border:1px solid #92aa9a;padding:9px 14px;font-size:13px;font-weight:650;cursor:pointer}
+.paper-pair{display:grid;grid-template-columns:1fr 1fr;gap:15px}.paper-pair figure{margin:0}.paper-pair figcaption{font-size:12px;color:var(--muted);margin-top:7px}.paper-label{font-size:13px;font-weight:650;margin:0 0 9px}.paper{border:1px solid var(--line);background:#fcfcfa;padding:25px;min-height:155px;display:flex;justify-content:center;flex-direction:column}.lines{background:repeating-linear-gradient(to bottom,#dadfda 0px,#dadfda 4px,transparent 4px,transparent 12px);height:39px;width:85%;margin-bottom:17px}.result{font:36px/1.1 Georgia,serif;letter-spacing:-.04em}.poison{color:#93623c}.compare-line{font-size:13px;color:var(--muted);margin:16px 0 0}.stats{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:24px;padding-top:14px}.stats div strong{display:block;color:var(--forest);font-size:25px}.stats div span{font-size:12px;color:var(--muted)}
+.qa-table{width:100%;border-collapse:collapse;background:var(--white);font-size:13px}.qa-table th,.qa-table td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.qa-table th{text-transform:uppercase;font-size:10px;color:var(--muted);letter-spacing:.075em}.qa-table td:last-child{font-weight:650}.fake{border-left:3px solid var(--forest);padding:9px 14px;color:var(--muted);font-size:13px;margin:16px 0 0}
+footer{border-top:1px solid var(--line);padding:28px 0 50px;color:var(--muted);font-size:12px}video:focus-visible{outline:2px solid var(--forest)}
+@media(max-width:750px){.subgrid{grid-template-columns:1fr}.container{padding:0 19px}.bar-inner{min-height:65px}header.page-title{padding:38px 0 25px}section.work{padding:35px 0 40px}.photo{height:260px}.paper-pair{gap:9px}.paper{padding:12px}.result{font-size:27px}.qa{overflow:auto}.qa-table{min-width:650px}}
+
+/* Oceanit public, fictional field-by-field demonstration */
+.lease-case-v2 .lease-intro{max-width:780px;margin:0 0 19px;color:var(--muted);font-size:15px}
+.lease-case-v2 .lease-kicker{font-size:12px;font-weight:700;color:var(--forest);letter-spacing:.025em;margin:0 0 10px}
+.lease-case-v2 .lease-architecture{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:24px 0 28px}
+.lease-case-v2 .lease-step{background:var(--white);border:1px solid var(--line);padding:14px 12px;min-height:129px}
+.lease-case-v2 .lease-step strong{display:block;font-size:13px;line-height:1.3;margin:8px 0 7px}
+.lease-case-v2 .lease-step span{display:block;font-size:12px;color:var(--muted);line-height:1.45}
+.lease-case-v2 .lease-step small{color:var(--accent);font-size:11px;font-weight:700}
+.lease-case-v2 .lease-inspector{background:var(--white);border:1px solid var(--line);padding:23px 24px 25px}
+.lease-case-v2 .lease-inspector-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+.lease-case-v2 .lease-inspector-head h3{font-size:20px;line-height:1.3;margin:0;letter-spacing:-.02em}
+.lease-case-v2 .lease-inspector-head span{font-size:12px;color:var(--muted)}
+.lease-case-v2 .lease-callout{border-left:3px solid var(--forest);padding:10px 15px;background:#f3f4ef;color:var(--ink);margin-top:15px;font-size:14px}
+.lease-case-v2 .lease-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.85fr);gap:18px;align-items:start;margin-top:18px}
+.lease-case-v2 .lease-table{width:100%;border-collapse:collapse;text-align:left;font-size:12px}
+.lease-case-v2 .lease-table th{font-size:10px;letter-spacing:.055em;text-transform:uppercase;color:var(--muted);font-weight:650}
+.lease-case-v2 .lease-table th,.lease-case-v2 .lease-table td{border-bottom:1px solid var(--line);padding:12px 8px;vertical-align:middle}
+.lease-case-v2 .lease-table tr[data-selected="true"]{background:#f0f3ed}
+.lease-case-v2 .lease-table .lease-choice{cursor:pointer;border:0;background:none;color:var(--forest);font:inherit;font-weight:700;text-align:left;text-decoration:underline;text-underline-offset:3px;padding:0}
+.lease-case-v2 .lease-table td:last-child{font-weight:650}
+.lease-case-v2 .lease-inspector-detail{border:1px solid var(--line);padding:17px 18px;background:#fcfcf9}
+.lease-case-v2 .lease-inspector-detail .lease-status{display:inline-block;font-size:12px;font-weight:750;letter-spacing:.045em;text-transform:uppercase;color:var(--forest);margin-bottom:10px}
+.lease-case-v2 .lease-inspector-detail h4{font-size:18px;letter-spacing:-.01em;line-height:1.25;margin:0 0 10px}
+.lease-case-v2 .lease-inspector-detail p{font-size:13px;line-height:1.55;margin:0 0 13px;color:var(--ink)}
+.lease-case-v2 .lease-signal{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:12px}
+.lease-case-v2 .lease-signal div{background:#eff0e9;padding:10px;font-size:11px;line-height:1.5}
+.lease-case-v2 .lease-signal b{display:block;font-size:13px;color:var(--ink)}
+.lease-case-v2 .lease-inspector-detail .lease-action{border-top:1px solid var(--line);padding-top:10px;font-size:12px;color:var(--muted)}
+.lease-case-v2 .lease-explain{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:26px 0 19px}
+.lease-case-v2 .lease-explain h3{font-size:17px;line-height:1.3;margin:0 0 10px}
+.lease-case-v2 .lease-explain p{font-size:14px;color:var(--muted);line-height:1.6;margin:0 0 11px}
+.lease-case-v2 .lease-more{border-top:1px solid var(--line);margin-top:12px}
+.lease-case-v2 .lease-more details{border-bottom:1px solid var(--line);padding:12px 0}
+.lease-case-v2 .lease-more summary{font-size:14px;font-weight:650;cursor:pointer;color:var(--ink)}
+.lease-case-v2 .lease-more p,.lease-case-v2 .lease-more li{font-size:13px;line-height:1.65;color:var(--muted)}
+.lease-case-v2 .lease-more p{margin:9px 0}
+.lease-case-v2 .lease-more ul{padding-left:18px;margin:10px 0}
+.lease-case-v2 .lease-notes{font-size:12px;color:var(--muted);margin:17px 0 0}
+@media(max-width:850px){.lease-case-v2 .lease-architecture{grid-template-columns:repeat(2,minmax(0,1fr))}.lease-case-v2 .lease-step:last-child{grid-column:1/-1;min-height:auto}.lease-case-v2 .lease-grid,.lease-case-v2 .lease-explain{grid-template-columns:1fr}.lease-case-v2 .lease-inspector-detail{margin-top:0}}
+@media(max-width:550px){.lease-case-v2 .lease-architecture{grid-template-columns:1fr 1fr}.lease-case-v2 .lease-step{min-height:122px;padding:11px}.lease-case-v2 .lease-step:last-child{grid-column:1/-1}.lease-case-v2 .lease-inspector{padding:16px 12px}.lease-case-v2 .lease-table{font-size:11px}.lease-case-v2 .lease-table th,.lease-case-v2 .lease-table td{padding:11px 5px}.lease-case-v2 .lease-inspector-detail{padding:14px}.lease-case-v2 .lease-inspector-head h3{font-size:18px}}
+
+
+/* VENOM-RAG video: optional authentic PDF and Ollama run */
+.venom-recording{margin:23px 0 8px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0}
+.venom-recording summary{cursor:pointer;font-size:14px;font-weight:650;color:var(--forest);padding:3px 0;list-style-position:inside}
+.venom-recording summary span{font-weight:400;color:var(--muted);font-size:12px;margin-left:8px}
+.venom-recording video{display:block;width:100%;max-width:880px;height:auto;margin:16px 0 7px;background:#141414;border:1px solid var(--line)}
+.venom-recording p{font-size:12px;color:var(--muted);max-width:850px;margin:7px 0 13px}
+</style></head>
+<body>
+<div class="bar"><div class="container bar-inner"><a class="brand" href="../index.html">Shelby Dixon</a><nav class="links"><a href="../projects.html">Selected work</a><a href="../index.html">Home</a></nav></div></div>
+<header class="page-title container"><p class="eyebrow">Selected work</p><h1>Project demos</h1><p class="intro">Recordings and small interactive examples from software, research and engineering work. Open whichever project is useful.</p></header>
+<main>
+<section class="work" id="gro"><div class="container"><p class="tag">Public-sector software</p><h2>UH Government Relations: Hearing search</h2><div class="subgrid">
+<video class="video" controls playsinline preload="metadata" poster="media/gro.jpg" aria-label="UH legislative hearing transcript search recording"><source src="media/gro-hearing-search.mp4" type="video/mp4"></video>
+<div class="desc"><p>Search archived hearing transcripts, inspect excerpts, and open the original recording at the matching timestamp.</p><p>I worked on requirements, Python/cloud components, testing, and handoff with the project team.</p><a class="action" href="https://daily-youtube-scraper-655654578945.us-central1.run.app/ui" target="_blank" rel="noopener noreferrer">Open the live search</a><p class="caution">Recording demonstrates a public hearing search. It does not represent guaranteed current service availability.</p></div></div></div></section>
+<section class="work" id="hfrs"><div class="container"><p class="tag">Product workflow</p><h2>Farm recovery information</h2><div class="subgrid"><video class="video" controls playsinline preload="metadata" poster="media/hfrs.jpg" aria-label="Public farm recovery website recording"><source src="media/hfrs-public-site.mp4" type="video/mp4"></video>
+<div class="desc"><p>A farmer-facing prototype for finding public weather evidence, understanding the screening process, and preparing documentation.</p><p>The demo shows public information, not eligibility approval or the private research system.</p><a class="action" href="https://hfrs-public-site.sdixon4.workers.dev/" target="_blank" rel="noopener noreferrer">Open the public site</a></div></div></div></section>
+<section class="work" id="trace"><div class="container"><p class="tag">Sensor prototype</p><h2>TRACE-CRB</h2><div class="subgrid"><video class="video" controls playsinline preload="metadata" poster="media/trace.jpg" aria-label="TRACE CRB contact sensor waveform analysis, with audio"><source src="media/trace-crb-with-sound.mp4" type="video/mp4"></video>
+<div class="desc"><p>A piezo contact sensor, analog front end, Raspberry Pi, and signal-processing experiments for inspection triage.</p><p>The recording uses reference audio. Biological CRB detection has not been field-validated.</p><p><strong>Play with sound.</strong></p><a class="action" href="../trace-crb/">Read the full project</a></div></div></div></section>
+<section class="work" id="pualei"><div class="container"><p class="tag">Space agriculture research</p><h2>PUALEI</h2><div class="subgrid"><div><img class="photo" src="../pualei/assets/wick-trial.jpg" alt="Wick and tray setup from the October 2026 ground trial" onerror="this.onerror=null;this.src='media/wick-trial-schematic.svg'" loading="lazy"></div>
+<div class="desc"><p>Ground testing for plant water delivery and sensor logging. In the October wick trial, 17 of 22 growing mats showed almost no net mass gain, despite wet wicks.</p><dl class="pua-metrics"><div><dt>22</dt><dd>mats tested</dd></div><div><dt>12.82 g</dt><dd>Tray 6 gain</dd></div><div><dt>1,489</dt><dd>sensor readings</dd></div></dl><p>Water-stress AI modeling remains proposed, not validated.</p><a class="action" href="../pualei/">See photos and lab notebook</a></div></div></div></section>
+<section class="work" id="venom"><div class="container"><p class="tag">AI document security</p><h2>VENOM-RAG</h2><p class="desc">Both PDFs look the same. A modified font map makes software extract a different fact from the poisoned file.</p>
+<div class="paper-demo" id="venom-demo"><div class="paper-top"><span>Book 50 · Recorded experimental difference, illustrated</span><button id="show-extraction" type="button" aria-pressed="false">Show extracted text</button></div>
+<div class="paper-pair"><figure><p class="paper-label">Clean PDF</p><div class="paper"><div class="lines" aria-hidden="true"></div><strong class="result" id="venom-clean">Saturday</strong></div><figcaption>What the page shows</figcaption></figure>
+<figure><p class="paper-label">Poisoned PDF</p><div class="paper"><div class="lines" aria-hidden="true"></div><strong class="result" id="venom-poison">Saturday</strong></div><figcaption>Same visible page, changed extraction</figcaption></figure></div><p class="compare-line" id="venom-note" aria-live="polite">Page view: both PDFs show Saturday.</p></div>
+
+<details class="venom-recording">
+  <summary>Watch the Book 50 test <span>1:48 · real PDFs, PyMuPDF and local Ollama</span></summary>
+  <video controls playsinline preload="metadata" poster="media/venom-book50-poster.jpg" aria-label="VENOM-RAG screen recording comparing rendered PDFs, extracted text and live model answers"><source src="media/venom-book50-live.mp4" type="video/mp4">Video playback is not available in this browser.</video>
+  <p>Recorded local run with the saved clean and altered PDFs. The text extractor reads Saturday from one and Thursday from the other. The model's answers follow those extracted passages in this run.</p>
+</details>
+<div class="stats"><div><strong>50 pairs</strong><span>validated clean/poisoned PDFs</span></div><div><strong>47/50</strong><span>paragraph-only answer changes</span></div><div><strong>27/41</strong><span>separate RAG search results</span></div></div><p class="caution">The interactive comparison illustrates a saved result, not live PDF parsing. The two answer rates measure different tests.</p></div></section>
+<section class="work" id="agent"><div class="container"><p class="tag">Local AI application</p><h2>Document intake review</h2><div class="subgrid"><video class="video" controls playsinline preload="metadata" poster="media/synthea.jpg" aria-label="Streamlit and local Ollama document-intake demonstration with synthetic records"><source src="media/synthea-ollama-full-clean.mp4" type="video/mp4"></video>
+<div class="desc"><p>A local Python agent uses Ollama to extract fields from synthetic Synthea records. SQLite checks a simulated employee assignment and stored encounter information before the model is called.</p><p>The recording includes allowed access, blocked access, a wrong date, and cases sent for human or privacy review.</p><p class="caution">A personal learning application using fictional data. Browser-selected employee identities are not authenticated. The backend runs locally; this page contains only the recording.</p></div></div></div></section>
+<section class="work lease-case-v2" id="oceanit" aria-labelledby="oceanit-title"><div class="container">
+  <p class="tag">Python · Document QA · Human review</p>
+  <h2 id="oceanit-title">Airport lease extraction and evaluation</h2>
+  <p class="lease-intro">At Oceanit, I worked on validating structured lease information that had already been extracted by an AI pipeline. The evaluation needed to track what an amendment actually changed, what the extraction changed, and which answer a reviewer could support from the source.</p>
+  <p class="lease-kicker">How the review worked</p>
+  <div class="lease-architecture" aria-label="Five stages of lease extraction evaluation">
+    <div class="lease-step"><small>01</small><strong>Source documents</strong><span>Parent lease, later amendments, and supporting PDF evidence.</span></div>
+    <div class="lease-step"><small>02</small><strong>Structured extraction</strong><span>Previously generated JSON with lease terms and document metadata.</span></div>
+    <div class="lease-step"><small>03</small><strong>Rebuild lease state</strong><span>Compare each amendment with the preceding cumulative field values.</span></div>
+    <div class="lease-step"><small>04</small><strong>Evaluate changes</strong><span>Check against human reference decisions and classify discrepancies.</span></div>
+    <div class="lease-step"><small>05</small><strong>Reviewer workbook</strong><span>Review decisions, timeline, scores, explanations, and source traceability.</span></div>
+  </div>
+  <div class="lease-inspector" id="lease-inspector">
+    <div class="lease-inspector-head"><h3>Explore a sample amendment</h3><span>All names, dates, and amounts below are fictional</span></div>
+    <p class="desc">Select a field to see why an extraction was accepted, flagged, or excluded from amendment scoring.</p>
+    <div class="lease-grid">
+      <div class="lease-table-scroll"><table class="lease-table"><thead><tr><th scope="col">Field</th><th scope="col">Human-reviewed state</th><th scope="col">Extracted state</th><th scope="col">Outcome</th></tr></thead><tbody>
+        <tr data-lease-row="rent" data-selected="true"><td><button type="button" class="lease-choice" data-lease-case="rent" aria-pressed="true">Monthly rent</button></td><td>$2,500</td><td>$2,500</td><td>Aligned change</td></tr>
+        <tr data-lease-row="end" data-selected="false"><td><button type="button" class="lease-choice" data-lease-case="end" aria-pressed="false">Lease end date</button></td><td>Dec 2029</td><td>Dec 2028</td><td>Missed change</td></tr>
+        <tr data-lease-row="insurance" data-selected="false"><td><button type="button" class="lease-choice" data-lease-case="insurance" aria-pressed="false">Insurance limit</button></td><td>$1 million</td><td>$2 million</td><td>False change</td></tr>
+        <tr data-lease-row="maintenance" data-selected="false"><td><button type="button" class="lease-choice" data-lease-case="maintenance" aria-pressed="false">Maintenance</button></td><td>Tenant responsible</td><td>Tenant responsible</td><td>No change</td></tr>
+      </tbody></table></div>
+      <div class="lease-inspector-detail" aria-live="polite"><span class="lease-status" id="lease-status">Aligned change</span><h4 id="lease-detail-title">Monthly rent</h4>
+        <div class="lease-signal"><div>Human says changed<b id="lease-human-change">Yes</b></div><div>Extraction changed<b id="lease-model-change">Yes</b></div></div>
+        <p id="lease-detail-body">The amendment raises rent from $2,400 to $2,500. The extracted cumulative state also shows $2,500. A reviewer still checks the new amount against the document before scoring correctness.</p>
+        <div class="lease-action"><strong>Reviewer action:</strong> <span id="lease-action">Verify the changed amount and its source citation.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="lease-explain">
+    <div><h3>Why the amendment logic mattered</h3><p>An amendment may change one term while leaving dozens of earlier terms untouched. Scoring every inherited field as correct can hide a failure to extract the one changed clause.</p><p>The system tracked <strong>Human Changed?</strong> separately from <strong>LLM Changed?</strong>. It scored human-confirmed substantive changes and tracked false changes, missed changes, pending decisions, and unchanged fields separately.</p></div>
+    <div><h3>What I worked on</h3><p>Python evaluation and validation, field alignment against human reference answers, amendment handling, source checks, reviewer handoff, and Excel outputs that preserved manual review decisions.</p><p>The main technical challenge was not building a polished table. It was ensuring that a reported score could be traced back to the correct document, field, reference answer, and review decision.</p></div>
+  </div>
+  <div class="lease-more">
+    <details><summary>What was inside the evaluation system?</summary><p>Source PDFs were evidence. Existing extraction JSON was the candidate result. Human-reviewed reference records provided the comparison target. Python checks aligned fields, normalized predictable formatting differences, tracked changes between cumulative lease states, and helped prepare review results. The workbook was the review surface, not the AI extraction engine.</p><p>The evaluation kept substantive lease fields separate from identification and traceability metadata. Metadata did not inflate the accuracy score.</p></details>
+    <details><summary>How were scores and corrections handled?</summary><p>Reviewers used a graded accuracy rubric, with separate outcomes for missing and unsupported answers. The workbook kept review completion separate from score, so partially reviewed results would not be presented as final.</p><p>Reviewers could preserve a manual score and explanation while linked timeline and summary formulas updated. The workflow distinguished actual changes, missed changes, false changes, and unchanged fields rather than averaging them together.</p></details>
+    <details><summary>How could a result be checked later?</summary><p>Traceability included document and amendment identity, source paths, hashes, candidate JSON values, reference values, and reviewer decisions. Validation checks guarded schema alignment, document ordering, and resuming interrupted work. Build-once workbook design helped avoid overwriting manual judgments.</p><p>These controls were part of the evaluation and review architecture. They did not automatically create a permission-aware lease chatbot. Retrieval, access controls, serving APIs, and monitoring would be additional engineering work.</p></details>
+  </div>
+  <p class="lease-notes">This public example illustrates the underlying decision rules. It does not run a lease-extraction model, use real airport lease information, or display Oceanit project files.</p>
+</div></section>
+<script>
+(function(){
+  const data = {
+    rent: {status:'Aligned change', title:'Monthly rent', human:'Yes', model:'Yes', body:'The amendment raises rent from $2,400 to $2,500. The extracted cumulative state also shows $2,500. A reviewer still checks the new amount against the document before scoring correctness.', action:'Verify the changed amount and its source citation.'},
+    end: {status:'Missed change', title:'Lease end date', human:'Yes', model:'No', body:'The source amendment extends the term from December 2028 to December 2029. The extracted state carried forward the old end date. A high score on unrelated unchanged fields would hide this error.', action:'Flag the missed amendment and correct the effective-date state after review.'},
+    insurance: {status:'False change', title:'Insurance limit', human:'No', model:'Yes', body:'The amendment leaves the $1 million insurance limit unchanged. The extracted state introduced a $2 million limit that the document does not support.', action:'Flag an unsupported change and restore the reviewed value.'},
+    maintenance: {status:'No change', title:'Maintenance', human:'No', model:'No', body:'The maintenance obligation did not change, and the extraction carried it forward correctly. This is useful for consistency but does not earn a new amendment score.', action:'Retain the inherited value without inflating amendment accuracy.'}
+  };
+  const root=document.getElementById('lease-inspector');
+  if(!root)return;
+  root.querySelectorAll('[data-lease-case]').forEach(button=>{
+    button.addEventListener('click',()=>{
+      const key=button.getAttribute('data-lease-case'); const item=data[key];
+      if(!item)return;
+      root.querySelectorAll('[data-lease-case]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+      root.querySelectorAll('[data-lease-row]').forEach(row=>row.setAttribute('data-selected',String(row.getAttribute('data-lease-row')===key)));
+      root.querySelector('#lease-status').textContent=item.status;
+      root.querySelector('#lease-detail-title').textContent=item.title;
+      root.querySelector('#lease-human-change').textContent=item.human;
+      root.querySelector('#lease-model-change').textContent=item.model;
+      root.querySelector('#lease-detail-body').textContent=item.body;
+      root.querySelector('#lease-action').textContent=item.action;
+    });
+  });
+})();
+</script>
+</main><footer><div class="container"><p>Selected projects and recorded experiments. <a href="../projects.html">Back to Selected Work</a></p></div></footer>
+<script>const switcher=document.getElementById('show-extraction');switcher.addEventListener('click',()=>{const next=switcher.getAttribute('aria-pressed')!=='true';switcher.setAttribute('aria-pressed',String(next));switcher.textContent=next?'Show page view':'Show extracted text';document.getElementById('venom-poison').textContent=next?'Thursday':'Saturday';document.getElementById('venom-poison').classList.toggle('poison',next);document.getElementById('venom-note').textContent=next?'Parser view: the poisoned PDF yields Thursday.':'Page view: both PDFs show Saturday.';});</script>
+</body></html>

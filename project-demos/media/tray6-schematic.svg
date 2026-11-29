@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320" aria-labelledby="title" role="img">
+<title id="title">Tray six schematic</title>
+<rect width="540" height="320" fill="#edf1eb"/><rect x="40" y="55" width="460" height="220" rx="10" fill="#dfecee" stroke="#5b7880" stroke-width="4"/>
+<rect x="68" y="75" width="404" height="177" rx="6" fill="#e9dec1" stroke="#c2b48f" stroke-width="3"/>
+<g stroke="#c5b790" stroke-width="2"><path d="M85 103H454M85 126H454M85 149H454M85 172H454M85 195H454M85 218H454"/></g>
+<path d="M270 251Q267 202 270 183Q273 157 310 151" stroke="#8a9e92" stroke-width="13" fill="none" stroke-linecap="round"/>
+<path d="M270 251Q267 202 270 183Q273 157 310 151" stroke="#fffef2" stroke-width="7" fill="none" stroke-linecap="round"/>
+<rect x="338" y="17" width="150" height="37" rx="3" fill="#fffef8" stroke="#c5cbbf"/><text x="413" y="41" text-anchor="middle" font-family="Arial" font-size="19" fill="#2e5146" font-weight="600">Tray 6</text>
+</svg>
