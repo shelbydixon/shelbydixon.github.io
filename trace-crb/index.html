@@ -101,6 +101,26 @@
       </div>
     </section>
 
+    <section class="live-circuit wrap" id="live-circuit" aria-labelledby="live-circuit-heading">
+      <header class="section-heading">
+        <p class="margin-note">Live demonstration<br><time datetime="2026-11-30">November 2026</time></p>
+        <div>
+          <h2 id="live-circuit-heading">From a tap to a waveform</h2>
+          <p class="circuit-intro">For the hands-on demo, I built a separate breadboard circuit that connects a piezo sensor to my Mac through a USB audio adapter. A gentle tap or scratch produces a visible response on screen.</p>
+        </div>
+      </header>
+      <figure class="circuit-figure">
+        <div class="circuit-scroll" role="region" tabindex="0" aria-label="Circuit schematic; scroll horizontally to see the full diagram on a small screen">
+          <img src="assets/live-piezo-schematic.svg" width="1600" height="680" alt="Passive piezo circuit: a 1 megohm resistor spans the sensor. Two 100 kilohm series resistors lead to a 1 kilohm resistor to common. Opposed 1N4001 diodes clamp the junction between the series resistors. A 100 nanofarad capacitor couples the output to the USB microphone input; sensor return connects to the plug sleeve." loading="lazy">
+        </div>
+        <figcaption>
+          <p>The piezo turns movement into a voltage. The resistors and diodes reduce and limit that signal, and the capacitor blocks DC. The USB adapter converts the signal into digital samples for the waveform display.</p>
+          <a class="circuit-open" href="assets/live-piezo-schematic.svg">Open full-size schematic</a>
+        </figcaption>
+      </figure>
+      <p class="circuit-scope">This passive circuit is the Mac demonstration setup. The earlier Pi recorder uses an amplifier. This demo shows a response to contact vibration; it does not identify an insect.</p>
+    </section>
+
     <section class="first-test paper" id="next">
       <div class="wrap essay-lead">
         <p class="margin-note">The next experiment</p>

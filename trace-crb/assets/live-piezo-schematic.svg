@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="680" viewBox="0 0 1600 680" role="img" aria-labelledby="title desc">
+<title id="title">Live piezo demonstration circuit</title>
+<desc id="desc">Passive piezo interface to a USB microphone input. The piezo and R1, 1 megohm, connect the piezo signal to common return. R2, 100 kilohms, leads to two opposed 1N4001 diodes to common. D1 cathode and D2 anode connect to this clamp node. R3, 100 kilohms, leads from the clamp node to an attenuated signal node, with R4, 1 kilohm, to common. C1, a nonpolar 100 nanofarad capacitor, couples the attenuated signal to the R terminal and ring of the USB microphone plug. Common connects to G and sleeve. L and tip are unused.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#17212b}
+.wire{fill:none;stroke:#17212b;stroke-width:3.5;stroke-linecap:square;stroke-linejoin:miter}
+.symbol{fill:white;stroke:#17212b;stroke-width:3.5;stroke-linejoin:miter}
+.id{font-size:24px;font-weight:700}
+.value{font-size:22px}
+.note{font-size:19px;fill:#536271}
+.blue{font-size:23px;font-weight:700;fill:#204bff}
+</style>
+<rect width="1600" height="680" fill="white"/>
+<text x="45" y="59" font-size="36" font-weight="700">Live piezo demonstration circuit</text>
+<text x="45" y="95" class="note">Passive piezo-to-USB audio interface</text>
+<g id="conductors">
+<path class="wire" d="M140 220H460"/>
+<path class="wire" d="M560 220H860"/>
+<path class="wire" d="M960 220H1180"/>
+<path class="wire" d="M1204 220H1340"/>
+<path class="wire" d="M140 570H1340"/>
+<path class="wire" d="M140 220L140 340"/>
+<path class="wire" d="M140 450L140 570"/>
+<path class="wire" d="M320 220L320 340"/>
+<path class="wire" d="M320 450L320 570"/>
+<path class="wire" d="M690 220L690 290"/>
+<path class="wire" d="M620 290H760"/>
+<path class="wire" d="M620 290L620 350"/>
+<path class="wire" d="M620 420L620 570"/>
+<path class="wire" d="M760 290L760 350"/>
+<path class="wire" d="M760 420L760 570"/>
+<path class="wire" d="M1070 220L1070 340"/>
+<path class="wire" d="M1070 450L1070 570"/>
+</g>
+<g id="P1"><rect class="symbol" x="85" y="340" width="110" height="110" rx="7"/>
+<text x="140" y="377" class="id" text-anchor="middle">P1</text>
+<text x="140" y="410" class="value" text-anchor="middle">PIEZO</text>
+<text x="110" y="300" class="note" text-anchor="end">red</text>
+<text x="110" y="503" class="note" text-anchor="end">black</text>
+</g>
+<g id="R1"><rect class="symbol" x="304" y="340" width="32" height="110"/>
+<text x="356" y="387.0" class="id" text-anchor="start">R1</text>
+<text x="356" y="419.0" class="value" text-anchor="start">1 MΩ</text>
+</g>
+<g id="R2"><rect class="symbol" x="460" y="204" width="100" height="32"/>
+<text x="510.0" y="160" class="id" text-anchor="middle">R2</text>
+<text x="510.0" y="192" class="value" text-anchor="middle">100 kΩ</text>
+</g>
+<g id="R3"><rect class="symbol" x="860" y="204" width="100" height="32"/>
+<text x="910.0" y="160" class="id" text-anchor="middle">R3</text>
+<text x="910.0" y="192" class="value" text-anchor="middle">100 kΩ</text>
+</g>
+<g id="R4"><rect class="symbol" x="1054" y="340" width="32" height="110"/>
+<text x="1106" y="387.0" class="id" text-anchor="start">R4</text>
+<text x="1106" y="419.0" class="value" text-anchor="start">1 kΩ</text>
+</g>
+<g id="D1" data-anode-net="common" data-cathode-net="clamp"><path class="symbol" d="M620 350L595 420H645Z"/>
+<path class="wire" d="M590 350H650"/>
+<text x="574" y="368" class="id" text-anchor="end">D1</text>
+<text x="574" y="400" class="value" text-anchor="end">1N4001</text>
+<text x="574" y="434" class="note" text-anchor="end">band at top</text>
+</g>
+<g id="D2" data-anode-net="clamp" data-cathode-net="common"><path class="symbol" d="M735 350H785L760 420Z"/>
+<path class="wire" d="M730 420H790"/>
+<text x="806" y="368" class="id" text-anchor="start">D2</text>
+<text x="806" y="400" class="value" text-anchor="start">1N4001</text>
+<text x="806" y="434" class="note" text-anchor="start">band at bottom</text>
+</g>
+<g id="C1">
+<path class="wire" d="M1180 188L1180 252"/>
+<path class="wire" d="M1204 188L1204 252"/>
+<text x="1192" y="139" class="id" text-anchor="middle">C1</text>
+<text x="1192" y="171" class="value" text-anchor="middle">100 nF</text>
+<text x="1192" y="290" class="note" text-anchor="middle">nonpolar</text>
+</g>
+<circle cx="320" cy="220" r="5.5" fill="#17212b"/>
+<circle cx="690" cy="220" r="5.5" fill="#17212b"/>
+<circle cx="690" cy="290" r="5.5" fill="#17212b"/>
+<circle cx="1070" cy="220" r="5.5" fill="#17212b"/>
+<circle cx="320" cy="570" r="5.5" fill="#17212b"/>
+<circle cx="620" cy="570" r="5.5" fill="#17212b"/>
+<circle cx="760" cy="570" r="5.5" fill="#17212b"/>
+<circle cx="1070" cy="570" r="5.5" fill="#17212b"/>
+<g id="usb-input"><rect x="1300" y="150" width="255" height="460" rx="10" fill="#f7f9ff" stroke="#204bff" stroke-width="2"/>
+<path class="wire" d="M1204 220H1340"/>
+<path class="wire" d="M1204 570H1340"/>
+<circle cx="1340" cy="220" r="6.5" fill="white" stroke="#17212b" stroke-width="3"/>
+<circle cx="1340" cy="570" r="6.5" fill="white" stroke="#17212b" stroke-width="3"/>
+<text x="1427" y="184" font-size="20" font-weight="700" text-anchor="middle">USB microphone input</text>
+<text x="1427" y="270" class="value" text-anchor="middle">Signal</text>
+<text x="1427" y="305" class="blue" text-anchor="middle">R / ring</text>
+<text x="1427" y="370" class="note" text-anchor="middle">L / tip unused</text>
+<text x="1427" y="490" class="value" text-anchor="middle">Return</text>
+<text x="1427" y="525" class="blue" text-anchor="middle">G / sleeve</text>
+</g>
+<text x="850" y="622" class="blue" text-anchor="middle">Signal common / return</text>
+</svg>

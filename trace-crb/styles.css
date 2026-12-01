@@ -51,3 +51,16 @@
 .bom-parts tbody th small { display:block; margin-top:.2rem; font-size:.875rem; line-height:1.45; color:#475466; }
 .bom-parts th:not(:first-child), .bom-parts td { text-align:right; padding-left:.55rem; }
 .bom-parts tbody a { margin-left:0; overflow-wrap:anywhere; }
+
+.live-circuit{padding-bottom:88px}
+.live-circuit .section-heading{border-top:1px solid var(--line);padding-top:48px}
+.live-circuit .margin-note time{display:inline-block;margin-top:8px;font-size:.875rem;font-weight:400;letter-spacing:normal;text-transform:none;color:var(--muted)}
+.circuit-intro{max-width:780px;margin-top:22px;color:#d3d8e1;font-family:Georgia,'Times New Roman',serif;font-size:1.125rem;line-height:1.7}
+.circuit-scroll{overflow-x:auto;background:#fff;border-radius:4px;overscroll-behavior-x:contain}
+.circuit-scroll:focus-visible{outline:3px solid #b6c4ff;outline-offset:5px}
+.circuit-scroll img{width:100%;min-width:900px;max-width:none;height:auto}
+.circuit-figure figcaption{display:flex;align-items:flex-start;justify-content:space-between;gap:32px;margin-top:20px;font-size:1rem;color:#c3cad5;line-height:1.7}
+.circuit-figure figcaption p{max-width:760px}
+.circuit-open{flex-shrink:0;color:#fff;min-height:44px;padding-block:5px}
+.circuit-scope{max-width:900px;margin-top:22px;font-size:1rem;color:#b8bec8}
+@media(max-width:700px){.live-circuit{padding-bottom:58px}.live-circuit .section-heading{padding-top:34px}.circuit-figure figcaption{display:block}.circuit-open{display:inline-block;margin-top:12px}.circuit-scroll img{min-width:860px}}
